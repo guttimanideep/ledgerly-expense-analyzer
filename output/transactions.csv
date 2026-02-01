@@ -1,0 +1,8 @@
+date,description,amount,type,category
+2025-01-01,AMAZON PAY,499.0,debit,Shopping
+2025-02-01,ZOMATO,180.0,debit,Food
+2025-03-01,UBER,220.0,debit,Travel
+2025-05-01,SALARY,35000.0,credit,Salary
+2025-06-01,NETFLIX,499.0,debit,Entertainment
+2025-07-01,SWIGGY,250.0,debit,Food
+2025-08-01,FLIPKART,1299.0,debit,Shopping
